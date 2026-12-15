@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0728-self-dividing-numbers](https://github.com/AdvaitShinde-creator/Leetcode/tree/master/0728-self-dividing-numbers) |
 | [0866-prime-palindrome](https://github.com/AdvaitShinde-creator/Leetcode/tree/master/0866-prime-palindrome) |
 | [0877-stone-game](https://github.com/AdvaitShinde-creator/Leetcode/tree/master/0877-stone-game) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/AdvaitShinde-creator/Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [2427-number-of-common-factors](https://github.com/AdvaitShinde-creator/Leetcode/tree/master/2427-number-of-common-factors) |
 | [2523-closest-prime-numbers-in-range](https://github.com/AdvaitShinde-creator/Leetcode/tree/master/2523-closest-prime-numbers-in-range) |
 ## Simulation
