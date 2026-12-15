@@ -1,17 +1,22 @@
+
 class Solution {
     public int subtractProductAndSum(int n) {
-        int sum = 0;
-        int product = 1;
-        int x = n;
+        return product(n) - sum(n);
+    }
 
-        while(x > 0){
-            int a = x % 10;
-            sum += a;
-            product *= a;
-            x = x/10;
+    public int sum(int n) {
+        if (n == 0) {
+            return 0;
         }
 
-        return product - sum;
-        
+        return (n % 10) + sum(n / 10);
+    }
+
+    public int product(int n) {
+        if (n == 0) {
+            return 1;
+        }
+
+        return (n % 10) * product(n / 10);
     }
 }
