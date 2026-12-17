@@ -7,9 +7,6 @@ class Solution {
             }
         }
 
-        if(sum == num){
-            return true;
-        }
-        return false;
+        return sum == num;
     }
 }
